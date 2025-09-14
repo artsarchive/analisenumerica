@@ -1,0 +1,4 @@
+funcao: np.cos(x) - x
+intervalo: 0.4, 1
+tolerancia: 1e-10
+max_iter: 30

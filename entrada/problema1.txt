@@ -1,0 +1,4 @@
+funcao: x**3 - 9*x + 3
+intervalo: 0, 1
+tolerancia: 1e-6
+max_iter: 100
